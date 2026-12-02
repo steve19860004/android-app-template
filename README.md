@@ -18,12 +18,15 @@
    按右上角綠色的 **Use this template** → **Create a new repository**，取一個英文名字（例：`my-first-app`），選 Public，按建立。
 2. **等它自動打包**
    到你新 repo 的 **Actions** 分頁，等綠色勾勾（約 3～5 分鐘）。
+   如果 Actions 是空的、沒在跑：點左邊「打包 APK」→ 右邊 **Run workflow** → 再按一次 **Run workflow**。
 3. **手機下載安裝**
    用手機打開：
    `https://github.com/<你的帳號>/<你的 repo>/releases/latest/download/app.apk`
    看到「成功了！」就代表整條路是通的。
-
-接下來打開 Claude，把 [START_PROMPT.md](START_PROMPT.md) 的開場提示詞貼進去，告訴它你的點子，它會一步一步帶你把這支 App 改成你要的功能。
+4. **讓 Claude 接手**（需要 Claude 付費版）
+   打開 [claude.ai/code](https://claude.ai/code)（或 Claude App 裡的 **Code** 分頁）→ 依提示連結 GitHub、安裝 Claude GitHub App。
+   ⚠️ 如果安裝時選了「Only select repositories」，記得把這個新 repo 勾進去，不然 Claude 看不到它。
+   選好你的 repo，把 [START_PROMPT.md](START_PROMPT.md) 的那段話貼進去，說出你的點子，它會一步一步帶你把這支 App 改成你要的功能。
 
 ## 設定簽章（強烈建議，做一次就好）
 

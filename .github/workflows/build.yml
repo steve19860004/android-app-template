@@ -5,7 +5,9 @@ name: 打包 APK
 
 on:
   push:
-    branches: [main]
+    # 任何分支推上來都會打包（Claude Code 有時會推到 claude/ 開頭的分支）
+    branches: ['**']
+    paths-ignore: ['**.md']
   workflow_dispatch:
 
 permissions:
