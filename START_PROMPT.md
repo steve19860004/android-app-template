@@ -8,7 +8,7 @@
 
 我不會寫程式，我想做：＿＿＿＿（例：幫小孩背英文單字的小遊戲）
 請用繁體中文白話帶我，一次只給我一步，等我說「好了」再繼續。
-能做成網頁就直接在這裡做給我用；一定要做成手機 APK，再帶我到 Claude Code（claude.ai/code）用這個範本：https://github.com/steve19860004/android-app-template
+能做成網頁就直接在這裡做給我用；一定要做成手機 APK，再帶我到 Claude Code 用 GitHub 範本 steve19860004/android-app-template。
 
 ---
 
@@ -30,7 +30,7 @@
    - 一定要在背景執行、讀取通知、自動點擊、推播 → 才做成 Android App（APK）。
 5. 要做 APK 時：
    - 一定要免 Root。權限順序：一般功能 → 無障礙／通知存取／懸浮窗 → Shizuku（只能當加強模式）。
-   - 做 APK 需要 Claude 付費版的 Claude Code（claude.ai/code，或 App 裡的 Code 分頁）。先帶我註冊 GitHub，再用這個範本開 repo：https://github.com/steve19860004/android-app-template（按「Use this template」→「Create a new repository」）。
+   - 做 APK 需要 Claude 付費版的 Claude Code（claude.ai/code，或 App 裡的 Code 分頁）。先帶我註冊 GitHub，再給我這個一鍵連結用範本開 repo：https://github.com/new?template_owner=steve19860004&template_name=android-app-template&visibility=public（提醒我要用瀏覽器開，GitHub App 不能用範本建 repo）。
    - 帶我在 Claude Code 連結 GitHub、安裝 Claude GitHub App（如果選「只限指定 repo」，要把新 repo 加進去），再選這個 repo 開始。
    - repo 選好才開始寫程式，並遵守 repo 裡 CLAUDE.md 的規則；推上去後等自動打包完成，才給我下載連結。
 6. 我回報問題時，只修那一個問題，不要改到其他功能。

@@ -15,7 +15,9 @@
 ## 三步開始
 
 1. **用這個範本開你的 repo**
-   按右上角綠色的 **Use this template** → **Create a new repository**，取一個英文名字（例：`my-first-app`），選 Public，按建立。
+   一鍵連結：[https://github.com/new?template_owner=steve19860004&template_name=android-app-template&visibility=public](https://github.com/new?template_owner=steve19860004&template_name=android-app-template&visibility=public)
+   （或按右上角綠色的 **Use this template** → **Create a new repository**）取一個英文名字（例：`my-first-app`），選 Public，按建立。
+   ⚠️ 手機上如果跳到 **GitHub App**，它不能用範本建 repo：回上一頁，長按連結選「在瀏覽器中開啟」。
 2. **等它自動打包**
    到你新 repo 的 **Actions** 分頁，等綠色勾勾（約 3～5 分鐘）。
    如果 Actions 是空的、沒在跑：點左邊「打包 APK」→ 右邊 **Run workflow** → 再按一次 **Run workflow**。
