@@ -56,6 +56,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ env.VER }}-b${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
           name: v${{ env.VER }}（build ${{ github.run_number }}）
           body: |
             簽章：${{ env.SIGNED }}
