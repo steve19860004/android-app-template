@@ -50,6 +50,7 @@ jobs:
         run: |
           VER=$(grep -oP 'versionName\s*=\s*"\K[^"]+' app/build.gradle.kts)
           echo "VER=$VER" >> "$GITHUB_ENV"
+          echo "MSG=$(git log -1 --pretty=%s)" >> "$GITHUB_ENV"
           cp app/build/outputs/apk/release/app-release.apk app.apk
 
       - name: 發佈到 Releases
@@ -60,6 +61,6 @@ jobs:
           name: v${{ env.VER }}（build ${{ github.run_number }}）
           body: |
             簽章：${{ env.SIGNED }}
-            更新內容：${{ github.event.head_commit.message }}
+            更新內容：${{ env.MSG }}
           files: app.apk
           make_latest: true
